@@ -1,0 +1,4 @@
+[18:19:44.608] [STEP ] API client initialised
+[18:19:44.609] [STEP ] Creating a booking with unique first name: FilterTestecf958b4
+[18:19:44.762] [STEP ] Filtering bookings by firstname=FilterTestecf958b4
+[18:19:44.825] [STEP ] Cleaned up booking 4699
