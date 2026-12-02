@@ -1,5 +1,0 @@
-[23:31:26.116] [STEP ] Test starting: OrangeHRM.Tests.UI.Pim.PimSearchFilterTests.ResetFilter_ShouldRestoreAllRecords
-[23:31:29.977] [STEP ] Opening Employee List and applying a name search
-[23:31:32.613] [STEP ] Resetting the filter
-[23:31:32.661] [STEP ] Verifying records are restored
-[23:31:35.373] [STEP ] Test finished: Passed — ResetFilter_ShouldRestoreAllRecords
