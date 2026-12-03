@@ -1,3 +1,0 @@
-[08:07:52.340] [STEP ] API client initialised
-[08:07:52.341] [STEP ] Filtering by non-existent name: zzz_no_such_guest_db33f77b8c5a463dbbac60ec307452e0
-[08:07:52.566] [STEP ] Received 0 result(s)
