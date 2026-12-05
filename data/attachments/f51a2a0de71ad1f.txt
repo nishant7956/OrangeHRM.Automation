@@ -1,0 +1,4 @@
+[18:53:01.545] [STEP ] Test starting: OrangeHRM.Tests.UI.Pim.PimSearchFilterTests.SearchByNonsenseName_ShouldShowNoRecordsFound
+[18:53:05.478] [STEP ] Searching for an employee name that does not exist
+[18:53:06.458] [STEP ] Verifying empty-state is displayed
+[18:53:06.971] [STEP ] Test finished: Passed — SearchByNonsenseName_ShouldShowNoRecordsFound
