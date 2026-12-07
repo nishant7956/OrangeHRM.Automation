@@ -1,2 +1,0 @@
-[18:49:41.181] [STEP ] Test starting: OrangeHRM.Tests.UI.Pim.PimEmployeeTests.AddEmployee_ShouldCreateEmployeeProfile
-[18:49:52.318] [STEP ] Test finished: Passed — AddEmployee_ShouldCreateEmployeeProfile
