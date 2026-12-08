@@ -1,4 +1,0 @@
-[23:57:01.288] [STEP ] Test starting: OrangeHRM.Tests.UI.Pim.PimSearchFilterTests.SearchByEmployeeId_ShouldShowAtMostOneResult
-[23:57:05.260] [STEP ] Opening Employee List and searching by a known Employee ID
-[23:57:06.309] [STEP ] Verifying result count is between 0 and 1
-[23:57:07.856] [STEP ] Test finished: Passed — SearchByEmployeeId_ShouldShowAtMostOneResult
