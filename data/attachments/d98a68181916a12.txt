@@ -1,3 +1,0 @@
-[21:59:28.313] [STEP ] API client initialised
-[21:59:28.315] [STEP ] Calling GET /booking
-[21:59:28.353] [STEP ] Received 3033 booking IDs
