@@ -1,2 +1,0 @@
-[01:00:34.983] [STEP ] Test starting: OrangeHRM.Tests.UI.Admin.AdminUserTests.SaveBlankUser_ShouldShowRequiredValidationMessages
-[01:00:41.071] [STEP ] Test finished: Passed — SaveBlankUser_ShouldShowRequiredValidationMessages
