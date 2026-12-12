@@ -1,3 +1,0 @@
-[03:41:35.615] [STEP ] Test starting: OrangeHRM.Tests.UI.Pim.PimEmployeeTests.AddEmployee_ShouldCreateEmployeeProfile
-[03:42:22.022] [STEP ] Test finished: Failed — AddEmployee_ShouldCreateEmployeeProfile
-[03:42:22.080] [ERROR] Screenshot saved: TestResults/AddEmployee_ShouldCreateEmployeeProfile_20261211_034222.png
