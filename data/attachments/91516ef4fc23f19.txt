@@ -1,2 +1,0 @@
-[03:33:11.369] [STEP ] Test starting: OrangeHRM.Tests.UI.Leave.LeaveTests.LeaveList_ShouldExposeSearchFilters
-[03:33:16.820] [STEP ] Test finished: Passed — LeaveList_ShouldExposeSearchFilters
