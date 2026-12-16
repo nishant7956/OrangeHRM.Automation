@@ -1,2 +1,0 @@
-[07:52:25.790] [STEP ] Test starting: OrangeHRM.Tests.UI.Recruitment.RecruitmentTests.CandidateList_ShouldExposeSearchFilters
-[07:52:31.502] [STEP ] Test finished: Passed — CandidateList_ShouldExposeSearchFilters
