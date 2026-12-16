@@ -1,0 +1,4 @@
+[20:00:43.424] [STEP ] Test starting: OrangeHRM.Tests.UI.Leave.LeaveNavigationTests.NavigateToLeave_ShouldShowLeaveListHeader
+[20:00:46.712] [STEP ] Opening the Leave module via sidebar
+[20:00:48.080] [STEP ] Verifying the Leave List header is visible
+[20:00:48.091] [STEP ] Test finished: Passed — NavigateToLeave_ShouldShowLeaveListHeader
