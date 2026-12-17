@@ -1,4 +1,0 @@
-[20:00:19.362] [STEP ] Test starting: OrangeHRM.Tests.UI.Admin.AdminUserRoleTests.ResetRoleFilter_ShouldRestoreAllUsers
-[20:00:22.741] [STEP ] Opening Admin module and getting initial total user count
-[20:00:25.057] [STEP ] Filtering by Admin role to reduce visible rows
-[20:00:26.699] [STEP ] Test finished: Passed — ResetRoleFilter_ShouldRestoreAllUsers
