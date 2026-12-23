@@ -1,4 +1,0 @@
-[17:39:29.061] [STEP ] Test starting: OrangeHRM.Tests.UI.Leave.LeaveNavigationTests.LeaveList_ShouldHaveSearchFilters
-[17:39:38.628] [STEP ] Opening the Leave module
-[17:39:42.109] [STEP ] Verifying the Search filter panel is present
-[17:39:42.120] [STEP ] Test finished: Passed — LeaveList_ShouldHaveSearchFilters
