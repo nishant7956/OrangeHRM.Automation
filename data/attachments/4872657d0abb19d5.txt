@@ -1,0 +1,4 @@
+[16:32:21.543] [STEP ] API client initialised
+[16:32:21.543] [STEP ] Calling GET /booking with only firstname
+[16:32:21.822] [STEP ] Calling GET /booking with firstname AND lastname
+[16:32:21.902] [STEP ] firstname=0 | firstname+lastname=0
