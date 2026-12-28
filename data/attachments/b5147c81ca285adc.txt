@@ -1,2 +1,0 @@
-[17:02:54.402] [STEP ] Test starting: OrangeHRM.Tests.UI.Pim.PimEmployeeTests.SearchEmployee_ShouldFindCreatedEmployee
-[17:03:07.093] [STEP ] Test finished: Passed — SearchEmployee_ShouldFindCreatedEmployee
