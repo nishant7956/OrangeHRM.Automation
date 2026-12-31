@@ -1,5 +1,0 @@
-[22:53:50.844] [STEP ] Test starting: OrangeHRM.Tests.UI.Admin.AdminUserRoleTests.FilterByEssRole_ShouldReturnFewerOrEqualResultsThanTotal
-[22:53:54.749] [STEP ] Opening Admin module and recording total user count
-[22:53:57.607] [STEP ] Filtering by 'ESS' role
-[22:53:59.335] [STEP ] Total users: 7, ESS users: 4
-[22:53:59.336] [STEP ] Test finished: Passed — FilterByEssRole_ShouldReturnFewerOrEqualResultsThanTotal
