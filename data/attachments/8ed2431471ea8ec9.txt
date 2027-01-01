@@ -1,2 +1,0 @@
-[18:00:52.587] [STEP ] Test starting: OrangeHRM.Tests.UI.Admin.AdminUserTests.SearchAdminUser_ShouldShowAdminInResults
-[18:00:59.115] [STEP ] Test finished: Passed — SearchAdminUser_ShouldShowAdminInResults
